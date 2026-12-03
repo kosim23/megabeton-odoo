@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_scada_marka_mapping_user,scada.marka.mapping.user,model_scada_marka_mapping,base.group_user,1,1,1,1
+access_scada_mikser_mapping_user,scada.mikser.mapping.user,model_scada_mikser_mapping,base.group_user,1,1,1,1
+access_scada_obyekt_mapping_user,scada.obyekt.mapping.user,model_scada_obyekt_mapping,base.group_user,1,1,1,1
